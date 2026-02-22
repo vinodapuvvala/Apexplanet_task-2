@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Interaction Studio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Web Interaction Studio</h1>
+    <p>Responsive Design & JavaScript Features</p>
+</header>
+
+<nav>
+    <a href="#contact">Contact</a>
+    <a href="#tasks">Task Manager</a>
+</nav>
+
+<div class="wrapper">
+
+    <!-- Contact Section -->
+    <section id="contact" class="box">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Full Name">
+            <small id="nameError" class="error"></small>
+
+            <input type="email" id="email" placeholder="Email Address">
+            <small id="emailError" class="error"></small>
+
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <small id="messageError" class="error"></small>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Task Section -->
+    <section id="tasks" class="box">
+        <h2>Task Manager</h2>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Add a task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
